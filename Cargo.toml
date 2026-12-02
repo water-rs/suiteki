@@ -2,7 +2,7 @@
 name = "suiteki"
 version = "0.1.1"
 edition = "2024"
-rust-version = "1.95"
+rust-version = "1.100"
 authors = ["Lexo Liu <me@lexo.cool>"]
 description = "A no_std string type that stores short strings inline, borrows static ones and reference-counts owned ones"
 repository = "https://github.com/water-rs/suiteki"
@@ -20,7 +20,7 @@ maintenance = { status = "actively-developed" }
 serde = { version = "1.0", default-features = false, features = [
   "alloc",
 ], optional = true }
-nami-core = { version = "0.5", default-features = false, optional = true }
+nami-core = { version = "0.6", default-features = false, optional = true }
 
 [dev-dependencies]
 criterion = { version = "0.8", features = ["html_reports"] }
